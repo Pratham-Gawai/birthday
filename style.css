@@ -61,7 +61,7 @@ body {
 }
 
 .hero-content {
-    padding : 50px;
+    margin : 50px;
     z-index: 2;
 }
 
