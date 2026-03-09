@@ -1,0 +1,43 @@
+<!-- surprise.html - Surprise Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise! - Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="memories.html">Our Memories</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="letter.html">My Letter</a></li>
+        </ul>
+    </nav>
+
+    <main class="surprise">
+        <h2>The Big Surprise! </h2>
+        <div class="video-container">
+        </div>
+        <p class="surprise-msg">you will see your surprices on we meet on sunday you have to open your in front of me with your bright smile🕯️</p>
+        <div id="confetti"></div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+    <script>
+        // Trigger confetti on load
+        window.onload = function() {
+            confetti({
+                particleCount: 100,
+                spread: 70,
+                origin: { y: 0.6 }
+            });
+            createFloatingHearts();
+        };
+    </script>
+</body>
+</html>

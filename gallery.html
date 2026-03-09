@@ -1,0 +1,47 @@
+<!-- gallery.html - Photo Gallery Page -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="memories.html">Our Memories</a></li>
+            <li><a href="gallery.html" class="active">Gallery</a></li>
+            <li><a href="letter.html">My Letter</a></li>
+        </ul>
+    </nav>
+
+    <main class="gallery">
+        <h2>Pictures of Us 💕</h2>
+        <div class="photo-grid">
+            <div class="photo-item">
+                <img src="photos/pic1.jpg" alt="Pic 1" class="zoom-img">
+                <div class="overlay">With your hand i feel very good</div>
+            </div>
+            <div class="photo-item">
+                <img src="photos/pic2.jpg" alt="Pic 2" class="zoom-img">
+                <div class="overlay">I feel very nice i want to feel it for my life</div>
+            </div>
+            <div class="photo-item">
+                <img src="photos/pic3.jpg" alt="Pic 3" class="zoom-img">
+                <div class="overlay">Your gift is very close to my heart for so long</div>
+            </div>
+            <!-- Add more photos as needed -->
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+    <script>
+        // Load gallery animations
+        addZoomEffect();
+        createFloatingHearts(); // Subtle hearts in background
+    </script>
+</body>
+</html>
